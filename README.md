@@ -1,2 +1,36 @@
-# it-support-home-lab
-Hands-on IT support, system administration, and troubleshooting labs.
+# IT Support & Troubleshooting Home Lab
+
+## Project Overview
+
+A hands-on home lab focused on developing practical IT support, system administration, and troubleshooting skills.
+
+## Lab Environment
+
+- macOS
+- Apple Silicon (ARM64)
+- 16 GB RAM
+- Terminal (Zsh)
+
+## Completed Labs
+
+- Lab 01: System Information Gathering
+
+## Planned Labs
+
+- Network Connectivity Troubleshooting
+- DNS Troubleshooting
+- User and File Permission Management
+- Windows System Administration
+- Active Directory Administration
+- Linux System Administration
+
+## Project Objectives
+
+- Develop practical IT troubleshooting skills.
+- Gain experience with command-line tools.
+- Document technical procedures and findings.
+- Build a professional IT support portfolio.
+
+## Project Status
+
+In Progress
