@@ -13,11 +13,13 @@ A hands-on home lab focused on developing practical IT support, system administr
 
 ## Completed Labs
 
-- Lab 01: System Information Gathering
+| Lab | Description | Status |
+|---|---|---|
+| [Lab 01 - System Information Gathering](labs/01-system-information.md) | System information collection and analysis | Completed |
+| [Lab 02 - Network Connectivity Troubleshooting](labs/02-network-connectivity.md) | Network diagnostics and VPN-aware troubleshooting | Completed |
 
 ## Planned Labs
 
-- Network Connectivity Troubleshooting
 - DNS Troubleshooting
 - User and File Permission Management
 - Windows System Administration
